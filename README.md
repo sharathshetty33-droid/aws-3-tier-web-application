@@ -1,7 +1,18 @@
 # aws-3-tier-web-application
 Network Configuration
 
-[Uploading aws-3-tier-network-project.zip…]()
+
+<img width="1641" height="395" alt="load-balancer-list" src="https://github.com/user-attachments/assets/39862d82-aa2f-48dc-8ac6-4a89a8caf68b" />
+<img width="1379" height="530" alt="ec2-instance-details" src="https://github.com/user-attachments/assets/3012b07c-3aa3-4c6f-b0ac-192ec96afdab" />
+<img width="1187" height="712" alt="internet-gateway-attached" src="https://github.com/user-attachments/assets/7291b293-7fac-4fdf-a93b-b158eb80bde9" />
+<img width="1375" height="585" alt="private-web-route-table-nat-route" src="https://github.com/user-attachments/assets/c02e5245-9d54-4045-a44f-6a4f0a8c02ca" />
+<img width="1373" height="524" alt="private-app-route-table-nat-route" src="https://github.com/user-attachments/assets/995a615e-589a-4d10-be3d-c2d0ed07ef24" />
+<img width="1654" height="704" alt="subnet-list-12-subnets" src="https://github.com/user-attachments/assets/b051345c-8594-4273-960e-1b2202c5afb2" />
+<img width="1614" height="466" alt="vpc-details" src="https://github.com/user-attachments/assets/2d1f1445-6d6a-4cd5-93d4-0a90a40f775c" />
+<img width="896" height="684" alt="aws-3-tier-architecture" src="https://github.com/user-attachments/assets/e99c0dfe-dd93-41c2-973a-da3781f2114a" />
+
+
+
 
 # AWS 3-Tier Web Application Architecture – Multi-AZ Network Configuration
 
