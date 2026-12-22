@@ -1,7 +1,7 @@
 # aws-3-tier-web-application
 Network Configuration
 
-
+<img width="1187" height="712" alt="internet-gateway-attached" src="https://github.com/user-attachments/assets/7291b293-7fac-4fdf-a93b-b158eb80bde9" />
 <img width="1641" height="395" alt="load-balancer-list" src="https://github.com/user-attachments/assets/39862d82-aa2f-48dc-8ac6-4a89a8caf68b" />
 <img width="1379" height="530" alt="ec2-instance-details" src="https://github.com/user-attachments/assets/3012b07c-3aa3-4c6f-b0ac-192ec96afdab" />
 <img width="1187" height="712" alt="internet-gateway-attached" src="https://github.com/user-attachments/assets/7291b293-7fac-4fdf-a93b-b158eb80bde9" />
